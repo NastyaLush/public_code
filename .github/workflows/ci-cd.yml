@@ -7,7 +7,7 @@ on:
     tags: ['v*']
 
 env:
-  TRIVY_VERSION: 0.66.0
+  TRIVY_VERSION: 0.77.0
 
 permissions:
   contents: read
