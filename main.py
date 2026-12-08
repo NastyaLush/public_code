@@ -25,5 +25,6 @@ def quote() -> dict[str, int]:
     if release == "v0.2.0":
         return {"amount": QUOTE_TOTAL}
     # The branches above preserve the two images used to demonstrate the incident.
-    # New releases use this response.
-    return {"total": QUOTE_TOTAL}
+    # New releases keep the historical field and add the new one, so that both
+    # old and new clients keep working.
+    return {"total": QUOTE_TOTAL, "amount": QUOTE_TOTAL}
